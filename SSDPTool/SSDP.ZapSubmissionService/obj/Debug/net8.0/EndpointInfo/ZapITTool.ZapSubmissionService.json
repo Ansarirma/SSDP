@@ -1,0 +1,569 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "ZapITTool.ZapSubmissionService",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/submitzap/process": {
+      "post": {
+        "tags": [
+          "ZapSubmission"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZapItProcessDetail"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZapItProcessDetail"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZapItProcessDetail"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/submitzap/transaction": {
+      "post": {
+        "tags": [
+          "ZapSubmission"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZapItTransactionDetail"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZapItTransactionDetail"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZapItTransactionDetail"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ZapItMenu": {
+        "type": "object",
+        "properties": {
+          "menuId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "menuName": {
+            "type": "string",
+            "nullable": true
+          },
+          "isSubMenu": {
+            "type": "boolean"
+          },
+          "parentMenuId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "createdBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "updatedDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "zapItRoleMenuMappings": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItRoleMenuMapping"
+            },
+            "nullable": true
+          },
+          "zapItStatusSteps": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItStatusStep"
+            },
+            "nullable": true
+          },
+          "zapItUserAccesses": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItUserAccess"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZapItProcessDetail": {
+        "type": "object",
+        "properties": {
+          "processId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "zapType": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "zapItTransactionDetails": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItTransactionDetail"
+            },
+            "nullable": true
+          },
+          "zapItTransactionDetailsArchives": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItTransactionDetailsArchive"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZapItRole": {
+        "type": "object",
+        "properties": {
+          "roleId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "roleName": {
+            "type": "string",
+            "nullable": true
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "zapItRoleMenuMappings": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItRoleMenuMapping"
+            },
+            "nullable": true
+          },
+          "zapItUserAccesses": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItUserAccess"
+            },
+            "nullable": true
+          },
+          "zapItUserRoles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItUserRole"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZapItRoleMenuMapping": {
+        "type": "object",
+        "properties": {
+          "mappingId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "roleId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "menuId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "menu": {
+            "$ref": "#/components/schemas/ZapItMenu"
+          },
+          "role": {
+            "$ref": "#/components/schemas/ZapItRole"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZapItStatus": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "statusName": {
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "createdBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "updatedDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "updatedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "zapItStatusSteps": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItStatusStep"
+            },
+            "nullable": true
+          },
+          "zapItTransactionDetails": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItTransactionDetail"
+            },
+            "nullable": true
+          },
+          "zapItTransactionDetailsArchives": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItTransactionDetailsArchive"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZapItStatusStep": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "statusId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "serverName": {
+            "type": "string",
+            "nullable": true
+          },
+          "databaseName": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "updatedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdby": {
+            "type": "string",
+            "nullable": true
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "menuId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "spName": {
+            "type": "string",
+            "nullable": true
+          },
+          "menu": {
+            "$ref": "#/components/schemas/ZapItMenu"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ZapItStatus"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZapItTransactionDetail": {
+        "type": "object",
+        "properties": {
+          "transactionId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "processId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "univid": {
+            "type": "string",
+            "nullable": true
+          },
+          "changeType": {
+            "type": "string",
+            "nullable": true
+          },
+          "changeValue": {
+            "type": "string",
+            "nullable": true
+          },
+          "originalValue": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "comments": {
+            "type": "string",
+            "nullable": true
+          },
+          "orgPolicyId": {
+            "type": "string",
+            "nullable": true
+          },
+          "process": {
+            "$ref": "#/components/schemas/ZapItProcessDetail"
+          },
+          "statusNavigation": {
+            "$ref": "#/components/schemas/ZapItStatus"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZapItTransactionDetailsArchive": {
+        "type": "object",
+        "properties": {
+          "transactionId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "processId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "univid": {
+            "type": "string",
+            "nullable": true
+          },
+          "changeType": {
+            "type": "string",
+            "nullable": true
+          },
+          "changeValue": {
+            "type": "string",
+            "nullable": true
+          },
+          "originalValue": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "comments": {
+            "type": "string",
+            "nullable": true
+          },
+          "archiveDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "orgPolicyId": {
+            "type": "string",
+            "nullable": true
+          },
+          "process": {
+            "$ref": "#/components/schemas/ZapItProcessDetail"
+          },
+          "statusNavigation": {
+            "$ref": "#/components/schemas/ZapItStatus"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZapItUserAccess": {
+        "type": "object",
+        "properties": {
+          "accessId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "roleId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "userRoleId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "menuId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "createdBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "updatedDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "menu": {
+            "$ref": "#/components/schemas/ZapItMenu"
+          },
+          "role": {
+            "$ref": "#/components/schemas/ZapItRole"
+          },
+          "userRole": {
+            "$ref": "#/components/schemas/ZapItUserRole"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZapItUserRole": {
+        "type": "object",
+        "properties": {
+          "userRoleId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "userId": {
+            "type": "string",
+            "nullable": true
+          },
+          "roleId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "createdBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "updatedDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "role": {
+            "$ref": "#/components/schemas/ZapItRole"
+          },
+          "zapItUserAccesses": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ZapItUserAccess"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "apiKey",
+        "description": "JWT Authorization header using the Bearer scheme. \r\n\r\n Enter 'Bearer' [space] and then your token in the text input below.\r\n\r\nExample: \"Bearer 1safsfsdfdfd\"",
+        "name": "Authorization",
+        "in": "header"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
+}

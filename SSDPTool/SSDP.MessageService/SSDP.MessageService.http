@@ -1,0 +1,6 @@
+@SSDP.MessageService_HostAddress = http://localhost:5245
+
+GET {{SSDP.MessageService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

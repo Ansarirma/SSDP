@@ -1,0 +1,287 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E17A8FAC-7381-6D2F-EE36-29E34DF6AB84}|SSDP.AuthenticationService\\SSDP.AuthenticationService.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.authenticationservice\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17A8FAC-7381-6D2F-EE36-29E34DF6AB84}|SSDP.AuthenticationService\\SSDP.AuthenticationService.csproj|solutionrelative:ssdp.authenticationservice\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\repositories\\userrolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\repositories\\userrolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\repositories\\userrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\repositories\\userrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\repositories\\userauditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\repositories\\userauditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\repositories\\tokenrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\repositories\\tokenrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\repositories\\templaterespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\repositories\\templaterespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\repositories\\statusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\repositories\\statusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\repositories\\processrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\repositories\\processrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\repositories\\menurespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\repositories\\menurespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17A8FAC-7381-6D2F-EE36-29E34DF6AB84}|SSDP.AuthenticationService\\SSDP.AuthenticationService.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.authenticationservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17A8FAC-7381-6D2F-EE36-29E34DF6AB84}|SSDP.AuthenticationService\\SSDP.AuthenticationService.csproj|solutionrelative:ssdp.authenticationservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\models\\ssdp_context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\models\\ssdp_context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\models\\categorytemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\models\\categorytemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|c:\\tfs\\membership\\dotnetapps\\dotnet 8 upgrade\\ssdptool\\ssdp.database\\interfaces\\itemplaterespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336C0A83-46B2-52F1-A2B4-5D0DBCFEB4EE}|SSDP.Database\\SSDP.Database.csproj|solutionrelative:ssdp.database\\interfaces\\itemplaterespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.AuthenticationService\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "SSDP.AuthenticationService\\Services\\AuthService.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.AuthenticationService\\Services\\AuthService.cs",
+              "RelativeToolTip": "SSDP.AuthenticationService\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:54:56.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRoleRepository.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\UserRoleRepository.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Repositories\\UserRoleRepository.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\UserRoleRepository.cs",
+              "RelativeToolTip": "SSDP.Database\\Repositories\\UserRoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:54:16.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserRespository.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\UserRespository.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Repositories\\UserRespository.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\UserRespository.cs",
+              "RelativeToolTip": "SSDP.Database\\Repositories\\UserRespository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:53:59.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserAuditRepository.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\UserAuditRepository.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Repositories\\UserAuditRepository.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\UserAuditRepository.cs",
+              "RelativeToolTip": "SSDP.Database\\Repositories\\UserAuditRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:53:44.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Repositories\\TransactionRepository.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\TransactionRepository.cs",
+              "RelativeToolTip": "SSDP.Database\\Repositories\\TransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:53:24.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TokenRespository.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\TokenRespository.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Repositories\\TokenRespository.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\TokenRespository.cs",
+              "RelativeToolTip": "SSDP.Database\\Repositories\\TokenRespository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:53:09.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StatusRepository.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\StatusRepository.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Repositories\\StatusRepository.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\StatusRepository.cs",
+              "RelativeToolTip": "SSDP.Database\\Repositories\\StatusRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:52:35.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RoleRepository.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\RoleRepository.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Repositories\\RoleRepository.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\RoleRepository.cs",
+              "RelativeToolTip": "SSDP.Database\\Repositories\\RoleRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T13:40:52.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProcessRepository.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\ProcessRepository.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Repositories\\ProcessRepository.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\ProcessRepository.cs",
+              "RelativeToolTip": "SSDP.Database\\Repositories\\ProcessRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:52:09.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MenuRespository.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\MenuRespository.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Repositories\\MenuRespository.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\MenuRespository.cs",
+              "RelativeToolTip": "SSDP.Database\\Repositories\\MenuRespository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:51:52.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.AuthenticationService\\Program.cs",
+              "RelativeDocumentMoniker": "SSDP.AuthenticationService\\Program.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.AuthenticationService\\Program.cs",
+              "RelativeToolTip": "SSDP.AuthenticationService\\Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAFIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:19:08.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SSDP_Context.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Models\\SSDP_Context.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Models\\SSDP_Context.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Models\\SSDP_Context.cs",
+              "RelativeToolTip": "SSDP.Database\\Models\\SSDP_Context.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAEwBsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T13:44:31.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TemplateRespository.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\TemplateRespository.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Repositories\\TemplateRespository.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Repositories\\TemplateRespository.cs",
+              "RelativeToolTip": "SSDP.Database\\Repositories\\TemplateRespository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T13:36:48.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryTemplate.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Models\\CategoryTemplate.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Models\\CategoryTemplate.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Models\\CategoryTemplate.cs",
+              "RelativeToolTip": "SSDP.Database\\Models\\CategoryTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T13:32:51.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITemplateRespository.cs",
+              "DocumentMoniker": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Interfaces\\ITemplateRespository.cs",
+              "RelativeDocumentMoniker": "SSDP.Database\\Interfaces\\ITemplateRespository.cs",
+              "ToolTip": "C:\\TFS\\Membership\\DotNetApps\\DotNet 8 Upgrade\\SSDPTool\\SSDP.Database\\Interfaces\\ITemplateRespository.cs",
+              "RelativeToolTip": "SSDP.Database\\Interfaces\\ITemplateRespository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T13:31:51.086Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

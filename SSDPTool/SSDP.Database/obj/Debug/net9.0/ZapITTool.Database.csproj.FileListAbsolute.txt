@@ -1,0 +1,14 @@
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\bin\Debug\net9.0\ZapITTool.Database.deps.json
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\bin\Debug\net9.0\ZapITTool.Database.dll
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\bin\Debug\net9.0\ZapITTool.Database.pdb
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\obj\Debug\net9.0\ZapITTool.Database.csproj.AssemblyReference.cache
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\obj\Debug\net9.0\ZapITTool.Database.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\obj\Debug\net9.0\ZapITTool.Database.AssemblyInfoInputs.cache
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\obj\Debug\net9.0\ZapITTool.Database.AssemblyInfo.cs
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\obj\Debug\net9.0\ZapITTool.Database.csproj.CoreCompileInputs.cache
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\obj\Debug\net9.0\ZapITTool.Database.dll
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\obj\Debug\net9.0\refint\ZapITTool.Database.dll
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\obj\Debug\net9.0\ZapITTool.Database.pdb
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\obj\Debug\net9.0\ref\ZapITTool.Database.dll
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\bin\Debug\net9.0\ZapITTool.Database.runtimeconfig.json
+C:\Users\PL77751\source\repos\ZapITTool\ZapITTool.Database\obj\Debug\net9.0\ZapITTool.Database.genruntimeconfig.cache

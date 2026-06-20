@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "ZapITTool.ZapSubmissionService.Controllers.ZapSubmissionController",
+    "Method": "SubmitProcess",
+    "RelativePath": "api/submitzap/process",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "process",
+        "Type": "ZapITTool.Database.Models.ZapItProcessDetail",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZapITTool.ZapSubmissionService.Controllers.ZapSubmissionController",
+    "Method": "SubmitTransaction",
+    "RelativePath": "api/submitzap/transaction",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "transaction",
+        "Type": "ZapITTool.Database.Models.ZapItTransactionDetail",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

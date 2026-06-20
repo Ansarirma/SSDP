@@ -1,0 +1,6 @@
+@SSDP.ZapSubmissionService_HostAddress = http://localhost:5049
+
+GET {{SSDP.ZapSubmissionService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

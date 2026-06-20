@@ -1,0 +1,2 @@
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Gateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Gateway\obj\Debug\net8.0\staticwebassets.build.json
