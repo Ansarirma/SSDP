@@ -1,0 +1,6 @@
+@SSDP.AuthenticationService_HostAddress = http://localhost:5086
+
+GET {{SSDP.AuthenticationService_HostAddress}}/AuthController/
+Accept: application/json
+
+###

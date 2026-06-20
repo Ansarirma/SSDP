@@ -1,0 +1,15 @@
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\bin\Release\net8.0\ZapITTool.Common.deps.json
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\bin\Release\net8.0\ZapITTool.Common.dll
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\bin\Release\net8.0\ZapITTool.Common.pdb
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\bin\Release\net8.0\ZapITTool.Database.dll
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\bin\Release\net8.0\ZapITTool.Database.pdb
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\obj\Release\net8.0\ZapITTool.Common.csproj.AssemblyReference.cache
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\obj\Release\net8.0\ZapITTool.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\obj\Release\net8.0\ZapITTool.Common.AssemblyInfoInputs.cache
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\obj\Release\net8.0\ZapITTool.Common.AssemblyInfo.cs
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\obj\Release\net8.0\ZapITTool.Common.csproj.CoreCompileInputs.cache
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\obj\Release\net8.0\ZapITToo.3C45C5CB.Up2Date
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\obj\Release\net8.0\ZapITTool.Common.dll
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\obj\Release\net8.0\refint\ZapITTool.Common.dll
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\obj\Release\net8.0\ZapITTool.Common.pdb
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\ZapITTool\ZapITTool.Common\obj\Release\net8.0\ref\ZapITTool.Common.dll

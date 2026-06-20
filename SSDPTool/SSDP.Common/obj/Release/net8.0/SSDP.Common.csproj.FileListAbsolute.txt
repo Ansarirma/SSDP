@@ -1,0 +1,12 @@
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\bin\Release\net8.0\SSDP.Common.deps.json
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\bin\Release\net8.0\SSDP.Common.dll
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\bin\Release\net8.0\SSDP.Common.pdb
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\obj\Release\net8.0\SSDP.Common.csproj.AssemblyReference.cache
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\obj\Release\net8.0\SSDP.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\obj\Release\net8.0\SSDP.Common.AssemblyInfoInputs.cache
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\obj\Release\net8.0\SSDP.Common.AssemblyInfo.cs
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\obj\Release\net8.0\SSDP.Common.csproj.CoreCompileInputs.cache
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\obj\Release\net8.0\SSDP.Common.dll
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\obj\Release\net8.0\refint\SSDP.Common.dll
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\obj\Release\net8.0\SSDP.Common.pdb
+C:\TFS\Membership\DotNetApps\DotNet 8 Upgrade\SSDPTool\SSDP.Common\obj\Release\net8.0\ref\SSDP.Common.dll

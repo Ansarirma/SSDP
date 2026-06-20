@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "SSDP.AuthenticationService\\SSDP.AuthenticationService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SSDP.Gateway\\SSDP.Gateway.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
